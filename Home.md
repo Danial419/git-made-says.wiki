@@ -1,1 +1,2 @@
-Welcome to the git-made-says wiki!
+Welcome to the git-made-says wiki! 
+i like it github
